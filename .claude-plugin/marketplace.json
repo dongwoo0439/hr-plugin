@@ -1,0 +1,13 @@
+{
+  "name": "hr-team",
+  "owner": { "name": "김동우" },
+  "description": "HR팀용 퇴직 위험 분석·대시보드 플러그인 목록",
+  "plugins": [
+    {
+      "name": "hr-plugin",
+      "source": "./",
+      "description": "HR 퇴직 위험 분석(/hr-risk)과 대시보드(/make_dashboard) 플러그인",
+      "version": "0.1.0"
+    }
+  ]
+}

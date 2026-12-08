@@ -1,0 +1,21 @@
+# 허용 목록 방식: 아래에 적은 것만 올린다 (인사 데이터·대응표·대시보드 결과물 보호)
+/*
+!/.gitignore
+!/README.md
+!/.claude-plugin/
+!/hr-risk/
+!/make_dashboard/
+/make_dashboard/*
+!/make_dashboard/SKILL.md
+!/make_dashboard/DASHBOARD_PLAN.md
+!/make_dashboard/scripts/
+!/make_dashboard/templates/
+# 어디에 있든 데이터·결과물은 올리지 않는다
+*.xlsx
+*.xls
+*.csv
+*.json
+!/.claude-plugin/*.json
+*.zip
+*.skill
+__pycache__/
